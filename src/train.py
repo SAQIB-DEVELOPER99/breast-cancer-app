@@ -28,7 +28,7 @@ def train(X_train, y_train):
     ])
     grid = GridSearchCV(
         pipe,
-                {"model__alpha": [100, 10, 2, 1, 0.2, 0.1]},,
+                {"model__alpha": [100, 10, 2, 1, 0.2, 0.1]},
         cv=StratifiedKFold(5, shuffle=True, random_state=42),
         scoring="roc_auc",
     )
